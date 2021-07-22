@@ -1,6 +1,10 @@
 # Table of contents
 
 * [[About toolbox|About]]
+  * [[Project goals|Goals]]
+  * [[Contributing to toolbox|Contributing]]
+  * [[Code of conduct|Code-of-conduct]]
+  * [[Security and disclosure policy|Security]]
 * [[Installing toolbox|Install]]
 * [[Basic usage|Basic-usage]]
 * [[Custom images|Custom-images]]
